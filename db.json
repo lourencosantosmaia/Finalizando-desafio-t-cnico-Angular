@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "nome": "Giana Sandrini",
+      "email": "giana@attomatus.com.br",
+      "cpf": "123.456.789-00",
+      "telefone": "11999999999",
+      "tipoTelefone": "CELULAR"
+    },
+    {
+      "nome": "Lourenço Santos Maia",
+      "email": "lourencosantosmaia@gmail.com",
+      "cpf": "12345678945",
+      "telefone": "13981461813",
+      "id": "kLQB3Nq5Y6c"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

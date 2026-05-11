@@ -1,0 +1,34 @@
+<div class="container" style="margin: 20px;">
+  <mat-card style="padding: 20px;">
+    <h2>Cadastrar Novo Usuário</h2>
+    
+    <form [formGroup]="userForm" (ngSubmit)="onSubmit()" style="display: flex; flex-direction: column; gap: 10px;">
+      
+      <mat-form-field appearance="fill">
+        <mat-label>Nome</mat-label>
+        <input matInput formControlName="nome">
+        <mat-error *ngIf="userForm.get('nome')?.invalid">Nome é obrigatório</mat-error>
+      </mat-form-field>
+
+      <mat-form-field appearance="fill">
+        <mat-label>E-mail</mat-label>
+        <input matInput formControlName="email">
+      </mat-form-field>
+
+      <mat-form-field appearance="fill">
+        <mat-label>CPF</mat-label>
+        <input matInput formControlName="cpf">
+      </mat-form-field>
+
+      <mat-form-field appearance="fill">
+        <mat-label>Telefone</mat-label>
+        <input matInput formControlName="telefone">
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" type="submit">
+        Salvar Usuário
+      </button>
+      
+    </form>
+  </mat-card>
+</div>
